@@ -1,0 +1,8 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore XAMPP and environment-specific configs
+/vendor/
+.env
+config/db.php
